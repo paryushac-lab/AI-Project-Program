@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="12" passed="11" failed="1" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-06-06T14:39:37 IST" name="Books to Scrape Suite" finished-at="2026-06-06T14:39:57 IST" duration-ms="19885">
+    <groups>
+    </groups>
+    <test started-at="2026-06-06T14:39:37 IST" name="Travel Category Validation Test" finished-at="2026-06-06T14:39:57 IST" duration-ms="19885">
+      <class name="tests.TravelCategoryTest">
+        <test-method is-config="true" signature="setupSuite()[pri:0, instance:tests.TravelCategoryTest@6b7906b3]" started-at="2026-06-06T14:39:37 IST" name="setupSuite" finished-at="2026-06-06T14:39:37 IST" duration-ms="33" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setupSuite -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.TravelCategoryTest@6b7906b3]" started-at="2026-06-06T14:39:37 IST" name="setUp" finished-at="2026-06-06T14:39:50 IST" duration-ms="12595" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="tc001_verifyTravelCategoryDisplayed()[pri:1, instance:tests.TravelCategoryTest@6b7906b3]" started-at="2026-06-06T14:39:50 IST" name="tc001_verifyTravelCategoryDisplayed" description="TC001: Verify Travel Category link is displayed in the sidebar" finished-at="2026-06-06T14:39:50 IST" duration-ms="432" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tc001_verifyTravelCategoryDisplayed -->
+        <test-method signature="tc002_verifyTravelCategoryNavigation()[pri:2, instance:tests.TravelCategoryTest@6b7906b3]" started-at="2026-06-06T14:39:50 IST" name="tc002_verifyTravelCategoryNavigation" description="TC002: Verify Travel Category Page navigates and opens successfully" finished-at="2026-06-06T14:39:54 IST" duration-ms="3214" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tc002_verifyTravelCategoryNavigation -->
+        <test-method signature="tc003_verifyTotalBookCount()[pri:3, instance:tests.TravelCategoryTest@6b7906b3]" started-at="2026-06-06T14:39:54 IST" name="tc003_verifyTotalBookCount" description="TC003: Verify Total Book Count on the page" finished-at="2026-06-06T14:39:54 IST" duration-ms="520" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tc003_verifyTotalBookCount -->
+        <test-method signature="tc004_verifyBookNames()[pri:4, instance:tests.TravelCategoryTest@6b7906b3]" started-at="2026-06-06T14:39:54 IST" name="tc004_verifyBookNames" description="TC004: Verify Book Names against Expected Data" finished-at="2026-06-06T14:39:54 IST" duration-ms="16" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tc004_verifyBookNames -->
+        <test-method signature="tc005_verifyBookPrices()[pri:5, instance:tests.TravelCategoryTest@6b7906b3]" started-at="2026-06-06T14:39:54 IST" name="tc005_verifyBookPrices" description="TC005: Verify Book Prices against Expected Data" finished-at="2026-06-06T14:39:54 IST" duration-ms="5" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tc005_verifyBookPrices -->
+        <test-method signature="tc006_verifyNameAndPriceMapping()[pri:6, instance:tests.TravelCategoryTest@6b7906b3]" started-at="2026-06-06T14:39:54 IST" name="tc006_verifyNameAndPriceMapping" description="TC006: Verify Name and Price Mapping matches expected data records" finished-at="2026-06-06T14:39:54 IST" duration-ms="13" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tc006_verifyNameAndPriceMapping -->
+        <test-method signature="tc007_verifyNoDuplicateBooks()[pri:7, instance:tests.TravelCategoryTest@6b7906b3]" started-at="2026-06-06T14:39:54 IST" name="tc007_verifyNoDuplicateBooks" description="TC007: Verify No Duplicate Books are present on the category page" finished-at="2026-06-06T14:39:54 IST" duration-ms="3" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tc007_verifyNoDuplicateBooks -->
+        <test-method signature="tc008_verifyPriceFormat()[pri:8, instance:tests.TravelCategoryTest@6b7906b3]" started-at="2026-06-06T14:39:54 IST" name="tc008_verifyPriceFormat" description="TC008: Verify Price Format matches Regex £d+.d{2}" finished-at="2026-06-06T14:39:55 IST" duration-ms="756" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tc008_verifyPriceFormat -->
+        <test-method signature="tc009_exportDataToExcel()[pri:9, instance:tests.TravelCategoryTest@6b7906b3]" started-at="2026-06-06T14:39:55 IST" name="tc009_exportDataToExcel" description="TC009: Export Scraped Book Data To Excel spreadsheet" finished-at="2026-06-06T14:39:57 IST" duration-ms="1763" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tc009_exportDataToExcel -->
+        <test-method signature="tc010_generateReport()[pri:10, instance:tests.TravelCategoryTest@6b7906b3]" started-at="2026-06-06T14:39:57 IST" name="tc010_generateReport" description="TC010: Verify Execution Report Configuration settings" finished-at="2026-06-06T14:39:57 IST" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tc010_generateReport -->
+        <test-method signature="tc011_screenshotOnFailure()[pri:11, instance:tests.TravelCategoryTest@6b7906b3]" started-at="2026-06-06T14:39:57 IST" name="tc011_screenshotOnFailure" description="TC011: Intentional Failure to demonstrate Screenshot on Test Failure" finished-at="2026-06-06T14:39:57 IST" duration-ms="3" status="FAIL">
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[Intentional assertion failure to trigger and verify the TestListener Screenshot capture feature.]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: Intentional assertion failure to trigger and verify the TestListener Screenshot capture feature.
+at org.testng.Assert.fail(Assert.java:111)
+at tests.TravelCategoryTest.tc011_screenshotOnFailure(TravelCategoryTest.java:236)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:664)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:228)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:961)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:201)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:819)
+at org.testng.TestRunner.run(TestRunner.java:619)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:443)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:437)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:397)
+at org.testng.SuiteRunner.run(SuiteRunner.java:336)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1301)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1228)
+at org.testng.TestNG.runSuites(TestNG.java:1134)
+at org.testng.TestNG.run(TestNG.java:1101)
+at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:308)
+at org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:71)
+at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:113)
+at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tc011_screenshotOnFailure -->
+        <test-method signature="tc012_crossBrowserExecution()[pri:12, instance:tests.TravelCategoryTest@6b7906b3]" started-at="2026-06-06T14:39:57 IST" name="tc012_crossBrowserExecution" description="TC012: Verify Cross Browser configuration settings" finished-at="2026-06-06T14:39:57 IST" duration-ms="5" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tc012_crossBrowserExecution -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.TravelCategoryTest@6b7906b3]" started-at="2026-06-06T14:39:57 IST" name="tearDown" finished-at="2026-06-06T14:39:57 IST" duration-ms="294" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- tests.TravelCategoryTest -->
+    </test> <!-- Travel Category Validation Test -->
+  </suite> <!-- Books to Scrape Suite -->
+</testng-results>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Books to Scrape Suite" parallel="none">
+    
+    <listeners>
+        <listener class-name="listeners.TestListener"/>
+    </listeners>
+
+    <test name="Travel Category Validation Test">
+        <classes>
+            <class name="tests.TravelCategoryTest"/>
+        </classes>
+    </test>
+</suite>

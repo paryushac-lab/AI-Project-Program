@@ -1,0 +1,517 @@
+<!DOCTYPE html>
+
+<html>
+  <head>
+  <meta charset='utf-8'>
+  <title>TestNG reports</title>
+
+    <link type="text/css" href="testng-reports1.css" rel="stylesheet" id="ultra" />
+    <link type="text/css" href="testng-reports.css" rel="stylesheet" id="retro" disabled="false"/>
+    <script type="text/javascript" src="jquery-3.6.0.min.js"></script>
+    <script type="text/javascript" src="testng-reports.js"></script>
+    <script type="text/javascript" src="https://www.google.com/jsapi"></script>
+    <script type='text/javascript'>
+      google.load('visualization', '1', {packages:['table']});
+      google.setOnLoadCallback(drawTable);
+      var suiteTableInitFunctions = new Array();
+      var suiteTableData = new Array();
+    </script>
+    <!--
+      <script type="text/javascript" src="jquery-ui/js/jquery-ui-1.8.16.custom.min.js"></script>
+     -->
+  </head>
+
+  <body>    <div class="top-banner-root">
+      <span class="top-banner-title-font">Test results</span>
+      <button id="button" class="button">Switch Retro Theme</button> <!-- button -->
+      <br/>
+      <span class="top-banner-font-1">1 suite, 1 failed test</span>
+    </div> <!-- top-banner-root -->
+    <div class="navigator-root">
+      <div class="navigator-suite-header">
+        <span>All suites</span>
+        <a href="#" title="Collapse/expand all the suites" class="collapse-all-link">
+          <img src="collapseall.gif" class="collapse-all-icon">
+          </img> <!-- collapse-all-icon -->
+        </a> <!-- collapse-all-link -->
+      </div> <!-- navigator-suite-header -->
+      <div class="suite">
+        <div class="rounded-window">
+          <div class="suite-header light-rounded-window-top">
+            <a href="#" panel-name="suite-Books_to_Scrape_Suite" class="navigator-link">
+              <span class="suite-name border-failed">Books to Scrape Suite</span>
+            </a> <!-- navigator-link -->
+          </div> <!-- suite-header light-rounded-window-top -->
+          <div class="navigator-suite-content">
+            <div class="suite-section-title">
+              <span>Info</span>
+            </div> <!-- suite-section-title -->
+            <div class="suite-section-content">
+              <ul>
+                <li>
+                  <a href="#" panel-name="test-xml-Books_to_Scrape_Suite" class="navigator-link ">
+                    <span>C:\Users\Jigar\Documents\AI project\src\test\resources\testng.xml</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="testlist-Books_to_Scrape_Suite" class="navigator-link ">
+                    <span class="test-stats">1 test</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="group-Books_to_Scrape_Suite" class="navigator-link ">
+                    <span>0 groups</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="times-Books_to_Scrape_Suite" class="navigator-link ">
+                    <span>Times</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="reporter-Books_to_Scrape_Suite" class="navigator-link ">
+                    <span>Reporter output</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="ignored-methods-Books_to_Scrape_Suite" class="navigator-link ">
+                    <span>Ignored methods</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="chronological-Books_to_Scrape_Suite" class="navigator-link ">
+                    <span>Chronological view</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+              </ul>
+            </div> <!-- suite-section-content -->
+            <div class="result-section">
+              <div class="suite-section-title">
+                <span>Results</span>
+              </div> <!-- suite-section-title -->
+              <div class="suite-section-content">
+                <ul>
+                  <li>
+                    <span class="method-stats">12 methods, 1 failed,   11 passed</span>
+                  </li>
+                  <li>
+                    <span class="method-list-title failed">Failed methods</span>
+                    <span class="show-or-hide-methods failed">
+                      <a href="#" panel-name="suite-Books_to_Scrape_Suite" class="hide-methods failed suite-Books_to_Scrape_Suite"> (hide)</a> <!-- hide-methods failed suite-Books_to_Scrape_Suite -->
+                      <a href="#" panel-name="suite-Books_to_Scrape_Suite" class="show-methods failed suite-Books_to_Scrape_Suite"> (show)</a> <!-- show-methods failed suite-Books_to_Scrape_Suite -->
+                    </span>
+                    <div class="method-list-content failed suite-Books_to_Scrape_Suite">
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Books_to_Scrape_Suite" title="tests.TravelCategoryTest" class="method navigator-link" hash-for-method="tc011_screenshotOnFailure">tc011_screenshotOnFailure</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                    </div> <!-- method-list-content failed suite-Books_to_Scrape_Suite -->
+                  </li>
+                  <li>
+                    <span class="method-list-title passed">Passed methods</span>
+                    <span class="show-or-hide-methods passed">
+                      <a href="#" panel-name="suite-Books_to_Scrape_Suite" class="hide-methods passed suite-Books_to_Scrape_Suite"> (hide)</a> <!-- hide-methods passed suite-Books_to_Scrape_Suite -->
+                      <a href="#" panel-name="suite-Books_to_Scrape_Suite" class="show-methods passed suite-Books_to_Scrape_Suite"> (show)</a> <!-- show-methods passed suite-Books_to_Scrape_Suite -->
+                    </span>
+                    <div class="method-list-content passed suite-Books_to_Scrape_Suite">
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Books_to_Scrape_Suite" title="tests.TravelCategoryTest" class="method navigator-link" hash-for-method="tc001_verifyTravelCategoryDisplayed">tc001_verifyTravelCategoryDisplayed</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Books_to_Scrape_Suite" title="tests.TravelCategoryTest" class="method navigator-link" hash-for-method="tc002_verifyTravelCategoryNavigation">tc002_verifyTravelCategoryNavigation</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Books_to_Scrape_Suite" title="tests.TravelCategoryTest" class="method navigator-link" hash-for-method="tc003_verifyTotalBookCount">tc003_verifyTotalBookCount</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Books_to_Scrape_Suite" title="tests.TravelCategoryTest" class="method navigator-link" hash-for-method="tc004_verifyBookNames">tc004_verifyBookNames</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Books_to_Scrape_Suite" title="tests.TravelCategoryTest" class="method navigator-link" hash-for-method="tc005_verifyBookPrices">tc005_verifyBookPrices</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Books_to_Scrape_Suite" title="tests.TravelCategoryTest" class="method navigator-link" hash-for-method="tc006_verifyNameAndPriceMapping">tc006_verifyNameAndPriceMapping</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Books_to_Scrape_Suite" title="tests.TravelCategoryTest" class="method navigator-link" hash-for-method="tc007_verifyNoDuplicateBooks">tc007_verifyNoDuplicateBooks</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Books_to_Scrape_Suite" title="tests.TravelCategoryTest" class="method navigator-link" hash-for-method="tc008_verifyPriceFormat">tc008_verifyPriceFormat</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Books_to_Scrape_Suite" title="tests.TravelCategoryTest" class="method navigator-link" hash-for-method="tc009_exportDataToExcel">tc009_exportDataToExcel</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Books_to_Scrape_Suite" title="tests.TravelCategoryTest" class="method navigator-link" hash-for-method="tc010_generateReport">tc010_generateReport</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Books_to_Scrape_Suite" title="tests.TravelCategoryTest" class="method navigator-link" hash-for-method="tc012_crossBrowserExecution">tc012_crossBrowserExecution</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                    </div> <!-- method-list-content passed suite-Books_to_Scrape_Suite -->
+                  </li>
+                </ul>
+              </div> <!-- suite-section-content -->
+            </div> <!-- result-section -->
+          </div> <!-- navigator-suite-content -->
+        </div> <!-- rounded-window -->
+      </div> <!-- suite -->
+    </div> <!-- navigator-root -->
+    <div class="wrapper">
+      <div class="main-panel-root">
+        <div panel-name="suite-Books_to_Scrape_Suite" class="panel Books_to_Scrape_Suite">
+          <div class="suite-Books_to_Scrape_Suite-class-failed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="failed.png"/>
+              <span class="class-name">tests.TravelCategoryTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="tc011_screenshotOnFailure">
+                  </a> <!-- tc011_screenshotOnFailure -->
+                  <span class="method-name">tc011_screenshotOnFailure</span>
+                  <div class="stack-trace">java.lang.AssertionError: Intentional assertion failure to trigger and verify the TestListener Screenshot capture feature.
+	at tests.TravelCategoryTest.tc011_screenshotOnFailure(TravelCategoryTest.java:236)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+... Removed 30 stack frames
+</div> <!-- stack-trace -->
+                  <em>
+(TC011: Intentional Failure to demonstrate Screenshot on Test Failure)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Books_to_Scrape_Suite-class-failed -->
+          <div class="suite-Books_to_Scrape_Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">tests.TravelCategoryTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="tc001_verifyTravelCategoryDisplayed">
+                  </a> <!-- tc001_verifyTravelCategoryDisplayed -->
+                  <span class="method-name">tc001_verifyTravelCategoryDisplayed</span>
+                  <em>
+(TC001: Verify Travel Category link is displayed in the sidebar)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="tc002_verifyTravelCategoryNavigation">
+                  </a> <!-- tc002_verifyTravelCategoryNavigation -->
+                  <span class="method-name">tc002_verifyTravelCategoryNavigation</span>
+                  <em>
+(TC002: Verify Travel Category Page navigates and opens successfully)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="tc003_verifyTotalBookCount">
+                  </a> <!-- tc003_verifyTotalBookCount -->
+                  <span class="method-name">tc003_verifyTotalBookCount</span>
+                  <em>
+(TC003: Verify Total Book Count on the page)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="tc004_verifyBookNames">
+                  </a> <!-- tc004_verifyBookNames -->
+                  <span class="method-name">tc004_verifyBookNames</span>
+                  <em>
+(TC004: Verify Book Names against Expected Data)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="tc005_verifyBookPrices">
+                  </a> <!-- tc005_verifyBookPrices -->
+                  <span class="method-name">tc005_verifyBookPrices</span>
+                  <em>
+(TC005: Verify Book Prices against Expected Data)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="tc006_verifyNameAndPriceMapping">
+                  </a> <!-- tc006_verifyNameAndPriceMapping -->
+                  <span class="method-name">tc006_verifyNameAndPriceMapping</span>
+                  <em>
+(TC006: Verify Name and Price Mapping matches expected data records)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="tc007_verifyNoDuplicateBooks">
+                  </a> <!-- tc007_verifyNoDuplicateBooks -->
+                  <span class="method-name">tc007_verifyNoDuplicateBooks</span>
+                  <em>
+(TC007: Verify No Duplicate Books are present on the category page)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="tc008_verifyPriceFormat">
+                  </a> <!-- tc008_verifyPriceFormat -->
+                  <span class="method-name">tc008_verifyPriceFormat</span>
+                  <em>
+(TC008: Verify Price Format matches Regex £d+.d{2})                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="tc009_exportDataToExcel">
+                  </a> <!-- tc009_exportDataToExcel -->
+                  <span class="method-name">tc009_exportDataToExcel</span>
+                  <em>
+(TC009: Export Scraped Book Data To Excel spreadsheet)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="tc010_generateReport">
+                  </a> <!-- tc010_generateReport -->
+                  <span class="method-name">tc010_generateReport</span>
+                  <em>
+(TC010: Verify Execution Report Configuration settings)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="tc012_crossBrowserExecution">
+                  </a> <!-- tc012_crossBrowserExecution -->
+                  <span class="method-name">tc012_crossBrowserExecution</span>
+                  <em>
+(TC012: Verify Cross Browser configuration settings)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Books_to_Scrape_Suite-class-passed -->
+        </div> <!-- panel Books_to_Scrape_Suite -->
+        <div panel-name="test-xml-Books_to_Scrape_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">C:\Users\Jigar\Documents\AI project\src\test\resources\testng.xml</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <pre>
+&lt;?xml version=&quot;1.0&quot; encoding=&quot;UTF-8&quot;?&gt;
+&lt;!DOCTYPE suite SYSTEM &quot;https://testng.org/testng-1.0.dtd&quot;&gt;
+&lt;suite name=&quot;Books to Scrape Suite&quot; guice-stage=&quot;DEVELOPMENT&quot; verbose=&quot;0&quot;&gt;
+  &lt;listeners&gt;
+    &lt;listener class-name=&quot;listeners.TestListener&quot;/&gt;
+  &lt;/listeners&gt;
+  &lt;test thread-count=&quot;5&quot; name=&quot;Travel Category Validation Test&quot; verbose=&quot;0&quot;&gt;
+    &lt;classes&gt;
+      &lt;class name=&quot;tests.TravelCategoryTest&quot;/&gt;
+    &lt;/classes&gt;
+  &lt;/test&gt; &lt;!-- Travel Category Validation Test --&gt;
+&lt;/suite&gt; &lt;!-- Books to Scrape Suite --&gt;
+            </pre>
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="testlist-Books_to_Scrape_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Tests for Books to Scrape Suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <ul>
+              <li>
+                <span class="test-name">Travel Category Validation Test (1 class)</span>
+              </li>
+            </ul>
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="group-Books_to_Scrape_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Groups for Books to Scrape Suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="times-Books_to_Scrape_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Times for Books to Scrape Suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <div class="times-div">
+              <script type="text/javascript">
+suiteTableInitFunctions.push('tableData_Books_to_Scrape_Suite');
+function tableData_Books_to_Scrape_Suite() {
+var data = new google.visualization.DataTable();
+data.addColumn('number', 'Number');
+data.addColumn('string', 'Method');
+data.addColumn('string', 'Class');
+data.addColumn('number', 'Time (ms)');
+data.addRows(12);
+data.setCell(0, 0, 0)
+data.setCell(0, 1, 'tc002_verifyTravelCategoryNavigation')
+data.setCell(0, 2, 'tests.TravelCategoryTest')
+data.setCell(0, 3, 3214);
+data.setCell(1, 0, 1)
+data.setCell(1, 1, 'tc009_exportDataToExcel')
+data.setCell(1, 2, 'tests.TravelCategoryTest')
+data.setCell(1, 3, 1763);
+data.setCell(2, 0, 2)
+data.setCell(2, 1, 'tc008_verifyPriceFormat')
+data.setCell(2, 2, 'tests.TravelCategoryTest')
+data.setCell(2, 3, 756);
+data.setCell(3, 0, 3)
+data.setCell(3, 1, 'tc003_verifyTotalBookCount')
+data.setCell(3, 2, 'tests.TravelCategoryTest')
+data.setCell(3, 3, 520);
+data.setCell(4, 0, 4)
+data.setCell(4, 1, 'tc001_verifyTravelCategoryDisplayed')
+data.setCell(4, 2, 'tests.TravelCategoryTest')
+data.setCell(4, 3, 432);
+data.setCell(5, 0, 5)
+data.setCell(5, 1, 'tc004_verifyBookNames')
+data.setCell(5, 2, 'tests.TravelCategoryTest')
+data.setCell(5, 3, 16);
+data.setCell(6, 0, 6)
+data.setCell(6, 1, 'tc006_verifyNameAndPriceMapping')
+data.setCell(6, 2, 'tests.TravelCategoryTest')
+data.setCell(6, 3, 13);
+data.setCell(7, 0, 7)
+data.setCell(7, 1, 'tc012_crossBrowserExecution')
+data.setCell(7, 2, 'tests.TravelCategoryTest')
+data.setCell(7, 3, 5);
+data.setCell(8, 0, 8)
+data.setCell(8, 1, 'tc005_verifyBookPrices')
+data.setCell(8, 2, 'tests.TravelCategoryTest')
+data.setCell(8, 3, 5);
+data.setCell(9, 0, 9)
+data.setCell(9, 1, 'tc007_verifyNoDuplicateBooks')
+data.setCell(9, 2, 'tests.TravelCategoryTest')
+data.setCell(9, 3, 3);
+data.setCell(10, 0, 10)
+data.setCell(10, 1, 'tc011_screenshotOnFailure')
+data.setCell(10, 2, 'tests.TravelCategoryTest')
+data.setCell(10, 3, 3);
+data.setCell(11, 0, 11)
+data.setCell(11, 1, 'tc010_generateReport')
+data.setCell(11, 2, 'tests.TravelCategoryTest')
+data.setCell(11, 3, 2);
+window.suiteTableData['Books_to_Scrape_Suite']= { tableData: data, tableDiv: 'times-div-Books_to_Scrape_Suite'}
+return data;
+}
+              </script>
+              <span class="suite-total-time">Total running time: 6 seconds</span>
+              <div id="times-div-Books_to_Scrape_Suite">
+              </div> <!-- times-div-Books_to_Scrape_Suite -->
+            </div> <!-- times-div -->
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="reporter-Books_to_Scrape_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Reporter output for Books to Scrape Suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="ignored-methods-Books_to_Scrape_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">0 ignored methods</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="chronological-Books_to_Scrape_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Methods in chronological order</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <div class="chronological-class">
+              <div class="chronological-class-name">tests.TravelCategoryTest</div> <!-- chronological-class-name -->
+              <div class="configuration-suite before">
+                <span class="method-name">setupSuite</span>
+                <span class="method-start">0 ms</span>
+              </div> <!-- configuration-suite before -->
+              <div class="configuration-class before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">91 ms</span>
+              </div> <!-- configuration-class before -->
+              <div class="test-method">
+                <span class="method-name">tc001_verifyTravelCategoryDisplayed</span>
+                <span class="method-start">12705 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">tc002_verifyTravelCategoryNavigation</span>
+                <span class="method-start">13145 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">tc003_verifyTotalBookCount</span>
+                <span class="method-start">16362 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">tc004_verifyBookNames</span>
+                <span class="method-start">16886 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">tc005_verifyBookPrices</span>
+                <span class="method-start">16907 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">tc006_verifyNameAndPriceMapping</span>
+                <span class="method-start">16914 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">tc007_verifyNoDuplicateBooks</span>
+                <span class="method-start">16932 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">tc008_verifyPriceFormat</span>
+                <span class="method-start">16946 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">tc009_exportDataToExcel</span>
+                <span class="method-start">17704 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">tc010_generateReport</span>
+                <span class="method-start">19471 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">tc011_screenshotOnFailure</span>
+                <span class="method-start">19475 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">tc012_crossBrowserExecution</span>
+                <span class="method-start">19619 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-class after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">19626 ms</span>
+              </div> <!-- configuration-class after -->
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+      </div> <!-- main-panel-root -->
+    </div> <!-- wrapper -->
+  </body>
+<script type="text/javascript" src="testng-reports2.js"></script>
+</html>

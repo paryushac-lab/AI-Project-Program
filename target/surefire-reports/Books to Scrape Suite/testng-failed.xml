@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [Books to Scrape Suite]" guice-stage="DEVELOPMENT" verbose="0">
+  <listeners>
+    <listener class-name="listeners.TestListener"/>
+  </listeners>
+  <test thread-count="5" name="Travel Category Validation Test(failed)" verbose="0">
+    <classes>
+      <class name="tests.TravelCategoryTest">
+        <methods>
+          <include name="setUp"/>
+          <include name="tearDown"/>
+          <include name="setupSuite"/>
+          <include name="tc011_screenshotOnFailure"/>
+        </methods>
+      </class> <!-- tests.TravelCategoryTest -->
+    </classes>
+  </test> <!-- Travel Category Validation Test(failed) -->
+</suite> <!-- Failed suite [Books to Scrape Suite] -->

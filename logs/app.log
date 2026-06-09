@@ -1,0 +1,440 @@
+2026-06-06 14:33:16 [main] INFO  base.BaseTest - Initializing Test Suite Execution
+2026-06-06 14:33:16 [main] INFO  utils.ExcelUtils - Generating expected Excel test data file at: C:\Users\Jigar\Documents\AI project/src/test/resources/TestData.xlsx
+2026-06-06 14:33:18 [main] INFO  utils.ExcelUtils - Sample Excel file generated successfully
+2026-06-06 14:33:18 [main] INFO  listeners.TestListener - Test Execution Suite 'Travel Category Validation Test' started.
+2026-06-06 14:33:18 [main] INFO  utils.ConfigReader - Configuration properties loaded successfully
+2026-06-06 14:33:18 [main] INFO  base.BaseTest - Setting up WebDriver: Browser = chrome, Headless = true
+2026-06-06 14:33:18 [main] INFO  utils.DriverFactory - Initializing WebDriver for browser: chrome | Headless: true
+2026-06-06 14:33:24 [main] INFO  utils.DriverFactory - WebDriver initialized successfully for thread: main
+2026-06-06 14:33:24 [main] INFO  base.BaseTest - Navigating to URL: https://books.toscrape.com/
+2026-06-06 14:33:28 [main] INFO  listeners.TestListener - Starting Test Case: tc001_verifyTravelCategoryDisplayed
+2026-06-06 14:33:28 [main] INFO  reports.ExtentManager - Initializing Extent Reports
+2026-06-06 14:33:28 [main] INFO  reports.ExtentManager - Extent Reports initialized successfully at: C:\Users\Jigar\Documents\AI project/reports/extent-report.html
+2026-06-06 14:33:28 [main] INFO  tests.TravelCategoryTest - Executing TC001
+2026-06-06 14:33:28 [main] INFO  pages.HomePage - Checking for the presence of the sidebar container using CSS Selector
+2026-06-06 14:33:49 [main] ERROR pages.HomePage - Sidebar container not found or displayed on HomePage: 
+org.openqa.selenium.TimeoutException: Expected condition failed: waiting for visibility of element located by By.cssSelector: .side_categories strong (tried for 15 second(s) with 500 milliseconds interval)
+Build info: version: '4.18.1', revision: 'b1d3319b48'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.10'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 148.0.7778.217, chrome: {chromedriverVersion: 148.0.7778.178 (d096af1c9e9..., userDataDir: C:\Users\Jigar\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:56262}, goog:processID: 5420, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:56262/devtoo..., se:cdpVersion: 148.0.7778.217, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: acd849d412bfb11a60d8d1219bf3f02d
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:84) ~[selenium-support-4.18.1.jar:?]
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:228) ~[selenium-support-4.18.1.jar:?]
+	at utils.WaitUtils.waitForVisibility(WaitUtils.java:19) ~[test-classes/:?]
+	at utils.WaitUtils.waitForVisibility(WaitUtils.java:26) ~[test-classes/:?]
+	at pages.HomePage.isSidebarDisplayed(HomePage.java:32) ~[test-classes/:?]
+	at tests.TravelCategoryTest.tc001_verifyTravelCategoryDisplayed(TravelCategoryTest.java:57) ~[test-classes/:?]
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103) ~[?:?]
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580) ~[?:?]
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139) ~[testng-7.9.0.jar:7.9.0]
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:664) ~[testng-7.9.0.jar:7.9.0]
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:228) ~[testng-7.9.0.jar:7.9.0]
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63) ~[testng-7.9.0.jar:7.9.0]
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:961) ~[testng-7.9.0.jar:7.9.0]
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:201) ~[testng-7.9.0.jar:7.9.0]
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148) ~[testng-7.9.0.jar:7.9.0]
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128) ~[testng-7.9.0.jar:7.9.0]
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596) [?:?]
+	at org.testng.TestRunner.privateRun(TestRunner.java:819) [testng-7.9.0.jar:7.9.0]
+	at org.testng.TestRunner.run(TestRunner.java:619) [testng-7.9.0.jar:7.9.0]
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:443) [testng-7.9.0.jar:7.9.0]
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:437) [testng-7.9.0.jar:7.9.0]
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:397) [testng-7.9.0.jar:7.9.0]
+	at org.testng.SuiteRunner.run(SuiteRunner.java:336) [testng-7.9.0.jar:7.9.0]
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52) [testng-7.9.0.jar:7.9.0]
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95) [testng-7.9.0.jar:7.9.0]
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1301) [testng-7.9.0.jar:7.9.0]
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1228) [testng-7.9.0.jar:7.9.0]
+	at org.testng.TestNG.runSuites(TestNG.java:1134) [testng-7.9.0.jar:7.9.0]
+	at org.testng.TestNG.run(TestNG.java:1101) [testng-7.9.0.jar:7.9.0]
+	at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:308) [surefire-testng-3.2.5.jar:3.2.5]
+	at org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:71) [surefire-testng-3.2.5.jar:3.2.5]
+	at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:113) [surefire-testng-3.2.5.jar:3.2.5]
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385) [surefire-booter-3.2.5.jar:3.2.5]
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162) [surefire-booter-3.2.5.jar:3.2.5]
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507) [surefire-booter-3.2.5.jar:3.2.5]
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495) [surefire-booter-3.2.5.jar:3.2.5]
+2026-06-06 14:33:49 [main] ERROR listeners.TestListener - Test Case Failed: tc001_verifyTravelCategoryDisplayed
+2026-06-06 14:33:49 [main] ERROR listeners.TestListener - Failure Details: 
+java.lang.AssertionError: Home Page sidebar list is not displayed! expected [true] but found [false]
+	at org.testng.Assert.fail(Assert.java:111) ~[testng-7.9.0.jar:7.9.0]
+	at org.testng.Assert.failNotEquals(Assert.java:1578) ~[testng-7.9.0.jar:7.9.0]
+	at org.testng.Assert.assertTrue(Assert.java:57) ~[testng-7.9.0.jar:7.9.0]
+	at tests.TravelCategoryTest.tc001_verifyTravelCategoryDisplayed(TravelCategoryTest.java:57) ~[test-classes/:?]
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103) ~[?:?]
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580) ~[?:?]
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139) ~[testng-7.9.0.jar:7.9.0]
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:664) ~[testng-7.9.0.jar:7.9.0]
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:228) ~[testng-7.9.0.jar:7.9.0]
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63) ~[testng-7.9.0.jar:7.9.0]
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:961) ~[testng-7.9.0.jar:7.9.0]
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:201) ~[testng-7.9.0.jar:7.9.0]
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148) ~[testng-7.9.0.jar:7.9.0]
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128) ~[testng-7.9.0.jar:7.9.0]
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596) [?:?]
+	at org.testng.TestRunner.privateRun(TestRunner.java:819) [testng-7.9.0.jar:7.9.0]
+	at org.testng.TestRunner.run(TestRunner.java:619) [testng-7.9.0.jar:7.9.0]
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:443) [testng-7.9.0.jar:7.9.0]
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:437) [testng-7.9.0.jar:7.9.0]
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:397) [testng-7.9.0.jar:7.9.0]
+	at org.testng.SuiteRunner.run(SuiteRunner.java:336) [testng-7.9.0.jar:7.9.0]
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52) [testng-7.9.0.jar:7.9.0]
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95) [testng-7.9.0.jar:7.9.0]
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1301) [testng-7.9.0.jar:7.9.0]
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1228) [testng-7.9.0.jar:7.9.0]
+	at org.testng.TestNG.runSuites(TestNG.java:1134) [testng-7.9.0.jar:7.9.0]
+	at org.testng.TestNG.run(TestNG.java:1101) [testng-7.9.0.jar:7.9.0]
+	at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:308) [surefire-testng-3.2.5.jar:3.2.5]
+	at org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:71) [surefire-testng-3.2.5.jar:3.2.5]
+	at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:113) [surefire-testng-3.2.5.jar:3.2.5]
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385) [surefire-booter-3.2.5.jar:3.2.5]
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162) [surefire-booter-3.2.5.jar:3.2.5]
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507) [surefire-booter-3.2.5.jar:3.2.5]
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495) [surefire-booter-3.2.5.jar:3.2.5]
+2026-06-06 14:33:49 [main] INFO  utils.ScreenshotUtils - Screenshot successfully captured and saved at: C:\Users\Jigar\Documents\AI project/Screenshots/tc001_verifyTravelCategoryDisplayed_20260606_143349.png
+2026-06-06 14:33:49 [main] INFO  listeners.TestListener - Starting Test Case: tc002_verifyTravelCategoryNavigation
+2026-06-06 14:33:49 [main] INFO  tests.TravelCategoryTest - Executing TC002
+2026-06-06 14:33:49 [main] INFO  pages.HomePage - Locating category links using CSS Selector
+2026-06-06 14:33:50 [main] INFO  pages.HomePage - Travel link identified. Clicking to navigate.
+2026-06-06 14:33:53 [main] INFO  pages.TravelPage - Verifying Travel page header display using CSS Selector
+2026-06-06 14:33:53 [main] INFO  listeners.TestListener - Test Case Passed: tc002_verifyTravelCategoryNavigation
+2026-06-06 14:33:53 [main] INFO  listeners.TestListener - Starting Test Case: tc003_verifyTotalBookCount
+2026-06-06 14:33:53 [main] INFO  tests.TravelCategoryTest - Executing TC003
+2026-06-06 14:33:53 [main] INFO  pages.TravelPage - Extracting book details from product cards on page
+2026-06-06 14:33:53 [main] INFO  pages.TravelPage - Found 11 book entities
+2026-06-06 14:33:54 [main] INFO  listeners.TestListener - Test Case Passed: tc003_verifyTotalBookCount
+2026-06-06 14:33:54 [main] INFO  listeners.TestListener - Starting Test Case: tc004_verifyBookNames
+2026-06-06 14:33:54 [main] INFO  tests.TravelCategoryTest - Executing TC004
+2026-06-06 14:33:54 [main] ERROR listeners.TestListener - Test Case Failed: tc004_verifyBookNames
+2026-06-06 14:33:54 [main] ERROR listeners.TestListener - Failure Details: 
+java.lang.AssertionError: The following asserts failed:
+	Expected book title not found in actual list: Full Moon over Noah's Ark expected [true] but found [false]
+	at org.testng.asserts.SoftAssert.assertAll(SoftAssert.java:46) ~[testng-7.9.0.jar:7.9.0]
+	at org.testng.asserts.SoftAssert.assertAll(SoftAssert.java:30) ~[testng-7.9.0.jar:7.9.0]
+	at tests.TravelCategoryTest.tc004_verifyBookNames(TravelCategoryTest.java:102) ~[test-classes/:?]
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103) ~[?:?]
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580) ~[?:?]
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139) ~[testng-7.9.0.jar:7.9.0]
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:664) ~[testng-7.9.0.jar:7.9.0]
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:228) ~[testng-7.9.0.jar:7.9.0]
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63) ~[testng-7.9.0.jar:7.9.0]
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:961) ~[testng-7.9.0.jar:7.9.0]
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:201) ~[testng-7.9.0.jar:7.9.0]
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148) ~[testng-7.9.0.jar:7.9.0]
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128) ~[testng-7.9.0.jar:7.9.0]
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596) [?:?]
+	at org.testng.TestRunner.privateRun(TestRunner.java:819) [testng-7.9.0.jar:7.9.0]
+	at org.testng.TestRunner.run(TestRunner.java:619) [testng-7.9.0.jar:7.9.0]
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:443) [testng-7.9.0.jar:7.9.0]
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:437) [testng-7.9.0.jar:7.9.0]
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:397) [testng-7.9.0.jar:7.9.0]
+	at org.testng.SuiteRunner.run(SuiteRunner.java:336) [testng-7.9.0.jar:7.9.0]
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52) [testng-7.9.0.jar:7.9.0]
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95) [testng-7.9.0.jar:7.9.0]
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1301) [testng-7.9.0.jar:7.9.0]
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1228) [testng-7.9.0.jar:7.9.0]
+	at org.testng.TestNG.runSuites(TestNG.java:1134) [testng-7.9.0.jar:7.9.0]
+	at org.testng.TestNG.run(TestNG.java:1101) [testng-7.9.0.jar:7.9.0]
+	at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:308) [surefire-testng-3.2.5.jar:3.2.5]
+	at org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:71) [surefire-testng-3.2.5.jar:3.2.5]
+	at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:113) [surefire-testng-3.2.5.jar:3.2.5]
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385) [surefire-booter-3.2.5.jar:3.2.5]
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162) [surefire-booter-3.2.5.jar:3.2.5]
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507) [surefire-booter-3.2.5.jar:3.2.5]
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495) [surefire-booter-3.2.5.jar:3.2.5]
+2026-06-06 14:33:54 [main] INFO  utils.ScreenshotUtils - Screenshot successfully captured and saved at: C:\Users\Jigar\Documents\AI project/Screenshots/tc004_verifyBookNames_20260606_143354.png
+2026-06-06 14:33:54 [main] INFO  listeners.TestListener - Starting Test Case: tc005_verifyBookPrices
+2026-06-06 14:33:54 [main] INFO  tests.TravelCategoryTest - Executing TC005
+2026-06-06 14:33:54 [main] INFO  listeners.TestListener - Test Case Passed: tc005_verifyBookPrices
+2026-06-06 14:33:54 [main] INFO  listeners.TestListener - Starting Test Case: tc006_verifyNameAndPriceMapping
+2026-06-06 14:33:54 [main] INFO  tests.TravelCategoryTest - Executing TC006
+2026-06-06 14:33:54 [main] ERROR listeners.TestListener - Test Case Failed: tc006_verifyNameAndPriceMapping
+2026-06-06 14:33:54 [main] ERROR listeners.TestListener - Failure Details: 
+java.lang.AssertionError: The following asserts failed:
+	Could not map book with expected title: Full Moon over Noah's Ark expected object to not be null
+	at org.testng.asserts.SoftAssert.assertAll(SoftAssert.java:46) ~[testng-7.9.0.jar:7.9.0]
+	at org.testng.asserts.SoftAssert.assertAll(SoftAssert.java:30) ~[testng-7.9.0.jar:7.9.0]
+	at tests.TravelCategoryTest.tc006_verifyNameAndPriceMapping(TravelCategoryTest.java:154) ~[test-classes/:?]
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103) ~[?:?]
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580) ~[?:?]
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139) ~[testng-7.9.0.jar:7.9.0]
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:664) ~[testng-7.9.0.jar:7.9.0]
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:228) ~[testng-7.9.0.jar:7.9.0]
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63) ~[testng-7.9.0.jar:7.9.0]
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:961) ~[testng-7.9.0.jar:7.9.0]
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:201) ~[testng-7.9.0.jar:7.9.0]
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148) ~[testng-7.9.0.jar:7.9.0]
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128) ~[testng-7.9.0.jar:7.9.0]
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596) [?:?]
+	at org.testng.TestRunner.privateRun(TestRunner.java:819) [testng-7.9.0.jar:7.9.0]
+	at org.testng.TestRunner.run(TestRunner.java:619) [testng-7.9.0.jar:7.9.0]
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:443) [testng-7.9.0.jar:7.9.0]
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:437) [testng-7.9.0.jar:7.9.0]
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:397) [testng-7.9.0.jar:7.9.0]
+	at org.testng.SuiteRunner.run(SuiteRunner.java:336) [testng-7.9.0.jar:7.9.0]
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52) [testng-7.9.0.jar:7.9.0]
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95) [testng-7.9.0.jar:7.9.0]
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1301) [testng-7.9.0.jar:7.9.0]
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1228) [testng-7.9.0.jar:7.9.0]
+	at org.testng.TestNG.runSuites(TestNG.java:1134) [testng-7.9.0.jar:7.9.0]
+	at org.testng.TestNG.run(TestNG.java:1101) [testng-7.9.0.jar:7.9.0]
+	at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:308) [surefire-testng-3.2.5.jar:3.2.5]
+	at org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:71) [surefire-testng-3.2.5.jar:3.2.5]
+	at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:113) [surefire-testng-3.2.5.jar:3.2.5]
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385) [surefire-booter-3.2.5.jar:3.2.5]
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162) [surefire-booter-3.2.5.jar:3.2.5]
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507) [surefire-booter-3.2.5.jar:3.2.5]
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495) [surefire-booter-3.2.5.jar:3.2.5]
+2026-06-06 14:33:54 [main] INFO  utils.ScreenshotUtils - Screenshot successfully captured and saved at: C:\Users\Jigar\Documents\AI project/Screenshots/tc006_verifyNameAndPriceMapping_20260606_143354.png
+2026-06-06 14:33:54 [main] INFO  listeners.TestListener - Starting Test Case: tc007_verifyNoDuplicateBooks
+2026-06-06 14:33:54 [main] INFO  tests.TravelCategoryTest - Executing TC007
+2026-06-06 14:33:54 [main] INFO  listeners.TestListener - Test Case Passed: tc007_verifyNoDuplicateBooks
+2026-06-06 14:33:54 [main] INFO  listeners.TestListener - Starting Test Case: tc008_verifyPriceFormat
+2026-06-06 14:33:54 [main] INFO  tests.TravelCategoryTest - Executing TC008
+2026-06-06 14:33:54 [main] INFO  pages.TravelPage - Verifying structural components in all book cards
+2026-06-06 14:33:55 [main] INFO  listeners.TestListener - Test Case Passed: tc008_verifyPriceFormat
+2026-06-06 14:33:55 [main] INFO  listeners.TestListener - Starting Test Case: tc009_exportDataToExcel
+2026-06-06 14:33:55 [main] INFO  tests.TravelCategoryTest - Executing TC009
+2026-06-06 14:33:55 [main] INFO  utils.ExcelUtils - Exporting 11 books to Excel: C:\Users\Jigar\Documents\AI project/TravelBooks.xlsx | Sheet: ScrapedBooks
+2026-06-06 14:33:55 [main] INFO  utils.ExcelUtils - Excel data exported successfully to C:\Users\Jigar\Documents\AI project/TravelBooks.xlsx
+2026-06-06 14:33:55 [main] INFO  listeners.TestListener - Test Case Passed: tc009_exportDataToExcel
+2026-06-06 14:33:55 [main] INFO  listeners.TestListener - Starting Test Case: tc010_generateReport
+2026-06-06 14:33:55 [main] INFO  tests.TravelCategoryTest - Executing TC010
+2026-06-06 14:33:55 [main] INFO  listeners.TestListener - Test Case Passed: tc010_generateReport
+2026-06-06 14:33:55 [main] INFO  listeners.TestListener - Starting Test Case: tc011_screenshotOnFailure
+2026-06-06 14:33:55 [main] INFO  tests.TravelCategoryTest - Executing TC011 - Triggering intentional failure for screenshot validation
+2026-06-06 14:33:55 [main] ERROR listeners.TestListener - Test Case Failed: tc011_screenshotOnFailure
+2026-06-06 14:33:55 [main] ERROR listeners.TestListener - Failure Details: 
+java.lang.AssertionError: Intentional assertion failure to trigger and verify the TestListener Screenshot capture feature.
+	at org.testng.Assert.fail(Assert.java:111) ~[testng-7.9.0.jar:7.9.0]
+	at tests.TravelCategoryTest.tc011_screenshotOnFailure(TravelCategoryTest.java:222) ~[test-classes/:?]
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103) ~[?:?]
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580) ~[?:?]
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139) ~[testng-7.9.0.jar:7.9.0]
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:664) ~[testng-7.9.0.jar:7.9.0]
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:228) ~[testng-7.9.0.jar:7.9.0]
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63) ~[testng-7.9.0.jar:7.9.0]
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:961) ~[testng-7.9.0.jar:7.9.0]
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:201) ~[testng-7.9.0.jar:7.9.0]
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148) ~[testng-7.9.0.jar:7.9.0]
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128) ~[testng-7.9.0.jar:7.9.0]
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596) [?:?]
+	at org.testng.TestRunner.privateRun(TestRunner.java:819) [testng-7.9.0.jar:7.9.0]
+	at org.testng.TestRunner.run(TestRunner.java:619) [testng-7.9.0.jar:7.9.0]
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:443) [testng-7.9.0.jar:7.9.0]
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:437) [testng-7.9.0.jar:7.9.0]
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:397) [testng-7.9.0.jar:7.9.0]
+	at org.testng.SuiteRunner.run(SuiteRunner.java:336) [testng-7.9.0.jar:7.9.0]
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52) [testng-7.9.0.jar:7.9.0]
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95) [testng-7.9.0.jar:7.9.0]
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1301) [testng-7.9.0.jar:7.9.0]
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1228) [testng-7.9.0.jar:7.9.0]
+	at org.testng.TestNG.runSuites(TestNG.java:1134) [testng-7.9.0.jar:7.9.0]
+	at org.testng.TestNG.run(TestNG.java:1101) [testng-7.9.0.jar:7.9.0]
+	at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:308) [surefire-testng-3.2.5.jar:3.2.5]
+	at org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:71) [surefire-testng-3.2.5.jar:3.2.5]
+	at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:113) [surefire-testng-3.2.5.jar:3.2.5]
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385) [surefire-booter-3.2.5.jar:3.2.5]
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162) [surefire-booter-3.2.5.jar:3.2.5]
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507) [surefire-booter-3.2.5.jar:3.2.5]
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495) [surefire-booter-3.2.5.jar:3.2.5]
+2026-06-06 14:33:55 [main] INFO  utils.ScreenshotUtils - Screenshot successfully captured and saved at: C:\Users\Jigar\Documents\AI project/Screenshots/tc011_screenshotOnFailure_20260606_143355.png
+2026-06-06 14:33:55 [main] INFO  listeners.TestListener - Starting Test Case: tc012_crossBrowserExecution
+2026-06-06 14:33:55 [main] INFO  tests.TravelCategoryTest - Executing TC012
+2026-06-06 14:33:55 [main] INFO  tests.TravelCategoryTest - Active Browser under test: chrome
+2026-06-06 14:33:55 [main] INFO  listeners.TestListener - Test Case Passed: tc012_crossBrowserExecution
+2026-06-06 14:33:55 [main] INFO  base.BaseTest - Tearing down WebDriver instance
+2026-06-06 14:33:55 [main] INFO  utils.DriverFactory - Quitting WebDriver for thread: main
+2026-06-06 14:33:56 [main] INFO  listeners.TestListener - Test Execution Suite 'Travel Category Validation Test' finished.
+2026-06-06 14:33:57 [main] INFO  listeners.TestListener - Extent report flushed successfully.
+2026-06-06 14:37:04 [main] INFO  base.BaseTest - Initializing Test Suite Execution
+2026-06-06 14:37:04 [main] INFO  utils.ExcelUtils - Generating expected Excel test data file at: C:\Users\Jigar\Documents\AI project/src/test/resources/TestData.xlsx
+2026-06-06 14:37:05 [main] INFO  utils.ExcelUtils - Sample Excel file generated successfully
+2026-06-06 14:37:05 [main] INFO  listeners.TestListener - Test Execution Suite 'Travel Category Validation Test' started.
+2026-06-06 14:37:05 [main] INFO  utils.ConfigReader - Configuration properties loaded successfully
+2026-06-06 14:37:05 [main] INFO  base.BaseTest - Setting up WebDriver: Browser = chrome, Headless = true
+2026-06-06 14:37:05 [main] INFO  utils.DriverFactory - Initializing WebDriver for browser: chrome | Headless: true
+2026-06-06 14:37:08 [main] INFO  utils.DriverFactory - WebDriver initialized successfully for thread: main
+2026-06-06 14:37:08 [main] INFO  base.BaseTest - Navigating to URL: https://books.toscrape.com/
+2026-06-06 14:37:11 [main] INFO  listeners.TestListener - Starting Test Case: tc001_verifyTravelCategoryDisplayed
+2026-06-06 14:37:11 [main] INFO  reports.ExtentManager - Initializing Extent Reports
+2026-06-06 14:37:12 [main] INFO  reports.ExtentManager - Extent Reports initialized successfully at: C:\Users\Jigar\Documents\AI project/reports/extent-report.html
+2026-06-06 14:37:12 [main] INFO  tests.TravelCategoryTest - Executing TC001
+2026-06-06 14:37:12 [main] INFO  pages.HomePage - Checking for the presence of the sidebar container using CSS Selector
+2026-06-06 14:37:12 [main] INFO  listeners.TestListener - Test Case Passed: tc001_verifyTravelCategoryDisplayed
+2026-06-06 14:37:12 [main] INFO  listeners.TestListener - Starting Test Case: tc002_verifyTravelCategoryNavigation
+2026-06-06 14:37:12 [main] INFO  tests.TravelCategoryTest - Executing TC002
+2026-06-06 14:37:12 [main] INFO  pages.HomePage - Locating category links using CSS Selector
+2026-06-06 14:37:13 [main] INFO  pages.HomePage - Travel link identified. Clicking to navigate.
+2026-06-06 14:37:14 [main] INFO  pages.TravelPage - Verifying Travel page header display using CSS Selector
+2026-06-06 14:37:14 [main] INFO  listeners.TestListener - Test Case Passed: tc002_verifyTravelCategoryNavigation
+2026-06-06 14:37:14 [main] INFO  listeners.TestListener - Starting Test Case: tc003_verifyTotalBookCount
+2026-06-06 14:37:14 [main] INFO  tests.TravelCategoryTest - Executing TC003
+2026-06-06 14:37:14 [main] INFO  pages.TravelPage - Extracting book details from product cards on page
+2026-06-06 14:37:14 [main] INFO  pages.TravelPage - Found 11 book entities
+2026-06-06 14:37:14 [main] INFO  listeners.TestListener - Test Case Passed: tc003_verifyTotalBookCount
+2026-06-06 14:37:14 [main] INFO  listeners.TestListener - Starting Test Case: tc004_verifyBookNames
+2026-06-06 14:37:14 [main] INFO  tests.TravelCategoryTest - Executing TC004
+2026-06-06 14:37:15 [main] INFO  listeners.TestListener - Test Case Passed: tc004_verifyBookNames
+2026-06-06 14:37:15 [main] INFO  listeners.TestListener - Starting Test Case: tc005_verifyBookPrices
+2026-06-06 14:37:15 [main] INFO  tests.TravelCategoryTest - Executing TC005
+2026-06-06 14:37:15 [main] INFO  listeners.TestListener - Test Case Passed: tc005_verifyBookPrices
+2026-06-06 14:37:15 [main] INFO  listeners.TestListener - Starting Test Case: tc006_verifyNameAndPriceMapping
+2026-06-06 14:37:15 [main] INFO  tests.TravelCategoryTest - Executing TC006
+2026-06-06 14:37:15 [main] INFO  listeners.TestListener - Test Case Passed: tc006_verifyNameAndPriceMapping
+2026-06-06 14:37:15 [main] INFO  listeners.TestListener - Starting Test Case: tc007_verifyNoDuplicateBooks
+2026-06-06 14:37:15 [main] INFO  tests.TravelCategoryTest - Executing TC007
+2026-06-06 14:37:15 [main] INFO  listeners.TestListener - Test Case Passed: tc007_verifyNoDuplicateBooks
+2026-06-06 14:37:15 [main] INFO  listeners.TestListener - Starting Test Case: tc008_verifyPriceFormat
+2026-06-06 14:37:15 [main] INFO  tests.TravelCategoryTest - Executing TC008
+2026-06-06 14:37:15 [main] INFO  pages.TravelPage - Verifying structural components in all book cards
+2026-06-06 14:37:15 [main] INFO  listeners.TestListener - Test Case Passed: tc008_verifyPriceFormat
+2026-06-06 14:37:15 [main] INFO  listeners.TestListener - Starting Test Case: tc009_exportDataToExcel
+2026-06-06 14:37:15 [main] INFO  tests.TravelCategoryTest - Executing TC009
+2026-06-06 14:37:15 [main] INFO  utils.ExcelUtils - Exporting 11 books to Excel: C:\Users\Jigar\Documents\AI project/TravelBooks.xlsx | Sheet: ScrapedBooks
+2026-06-06 14:37:16 [main] INFO  utils.ExcelUtils - Excel data exported successfully to C:\Users\Jigar\Documents\AI project/TravelBooks.xlsx
+2026-06-06 14:37:16 [main] INFO  listeners.TestListener - Test Case Passed: tc009_exportDataToExcel
+2026-06-06 14:37:16 [main] INFO  listeners.TestListener - Starting Test Case: tc010_generateReport
+2026-06-06 14:37:16 [main] INFO  tests.TravelCategoryTest - Executing TC010
+2026-06-06 14:37:16 [main] INFO  listeners.TestListener - Test Case Passed: tc010_generateReport
+2026-06-06 14:37:16 [main] INFO  listeners.TestListener - Starting Test Case: tc011_screenshotOnFailure
+2026-06-06 14:37:16 [main] INFO  tests.TravelCategoryTest - Executing TC011 - Triggering intentional failure for screenshot validation
+2026-06-06 14:37:16 [main] ERROR listeners.TestListener - Test Case Failed: tc011_screenshotOnFailure
+2026-06-06 14:37:16 [main] ERROR listeners.TestListener - Failure Details: 
+java.lang.AssertionError: Intentional assertion failure to trigger and verify the TestListener Screenshot capture feature.
+	at org.testng.Assert.fail(Assert.java:111) ~[testng-7.9.0.jar:7.9.0]
+	at tests.TravelCategoryTest.tc011_screenshotOnFailure(TravelCategoryTest.java:236) ~[test-classes/:?]
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103) ~[?:?]
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580) ~[?:?]
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139) ~[testng-7.9.0.jar:7.9.0]
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:664) ~[testng-7.9.0.jar:7.9.0]
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:228) ~[testng-7.9.0.jar:7.9.0]
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63) ~[testng-7.9.0.jar:7.9.0]
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:961) ~[testng-7.9.0.jar:7.9.0]
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:201) ~[testng-7.9.0.jar:7.9.0]
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148) ~[testng-7.9.0.jar:7.9.0]
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128) ~[testng-7.9.0.jar:7.9.0]
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596) [?:?]
+	at org.testng.TestRunner.privateRun(TestRunner.java:819) [testng-7.9.0.jar:7.9.0]
+	at org.testng.TestRunner.run(TestRunner.java:619) [testng-7.9.0.jar:7.9.0]
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:443) [testng-7.9.0.jar:7.9.0]
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:437) [testng-7.9.0.jar:7.9.0]
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:397) [testng-7.9.0.jar:7.9.0]
+	at org.testng.SuiteRunner.run(SuiteRunner.java:336) [testng-7.9.0.jar:7.9.0]
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52) [testng-7.9.0.jar:7.9.0]
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95) [testng-7.9.0.jar:7.9.0]
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1301) [testng-7.9.0.jar:7.9.0]
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1228) [testng-7.9.0.jar:7.9.0]
+	at org.testng.TestNG.runSuites(TestNG.java:1134) [testng-7.9.0.jar:7.9.0]
+	at org.testng.TestNG.run(TestNG.java:1101) [testng-7.9.0.jar:7.9.0]
+	at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:308) [surefire-testng-3.2.5.jar:3.2.5]
+	at org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:71) [surefire-testng-3.2.5.jar:3.2.5]
+	at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:113) [surefire-testng-3.2.5.jar:3.2.5]
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385) [surefire-booter-3.2.5.jar:3.2.5]
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162) [surefire-booter-3.2.5.jar:3.2.5]
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507) [surefire-booter-3.2.5.jar:3.2.5]
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495) [surefire-booter-3.2.5.jar:3.2.5]
+2026-06-06 14:37:16 [main] INFO  utils.ScreenshotUtils - Screenshot successfully captured and saved at: C:\Users\Jigar\Documents\AI project/Screenshots/tc011_screenshotOnFailure_20260606_143716.png
+2026-06-06 14:37:16 [main] INFO  listeners.TestListener - Starting Test Case: tc012_crossBrowserExecution
+2026-06-06 14:37:16 [main] INFO  tests.TravelCategoryTest - Executing TC012
+2026-06-06 14:37:16 [main] INFO  tests.TravelCategoryTest - Active Browser under test: chrome
+2026-06-06 14:37:16 [main] INFO  listeners.TestListener - Test Case Passed: tc012_crossBrowserExecution
+2026-06-06 14:37:16 [main] INFO  base.BaseTest - Tearing down WebDriver instance
+2026-06-06 14:37:16 [main] INFO  utils.DriverFactory - Quitting WebDriver for thread: main
+2026-06-06 14:37:16 [main] INFO  listeners.TestListener - Test Execution Suite 'Travel Category Validation Test' finished.
+2026-06-06 14:37:17 [main] INFO  listeners.TestListener - Extent report flushed successfully.
+2026-06-06 14:39:37 [main] INFO  base.BaseTest - Initializing Test Suite Execution
+2026-06-06 14:39:37 [main] INFO  listeners.TestListener - Test Execution Suite 'Travel Category Validation Test' started.
+2026-06-06 14:39:37 [main] INFO  utils.ConfigReader - Configuration properties loaded successfully
+2026-06-06 14:39:37 [main] INFO  base.BaseTest - Setting up WebDriver: Browser = chrome, Headless = true
+2026-06-06 14:39:37 [main] INFO  utils.DriverFactory - Initializing WebDriver for browser: chrome | Headless: true
+2026-06-06 14:39:40 [main] INFO  utils.DriverFactory - WebDriver initialized successfully for thread: main
+2026-06-06 14:39:40 [main] INFO  base.BaseTest - Navigating to URL: https://books.toscrape.com/
+2026-06-06 14:39:50 [main] INFO  listeners.TestListener - Starting Test Case: tc001_verifyTravelCategoryDisplayed
+2026-06-06 14:39:50 [main] INFO  reports.ExtentManager - Initializing Extent Reports
+2026-06-06 14:39:50 [main] INFO  reports.ExtentManager - Extent Reports initialized successfully at: C:\Users\Jigar\Documents\AI project/reports/extent-report.html
+2026-06-06 14:39:50 [main] INFO  tests.TravelCategoryTest - Executing TC001
+2026-06-06 14:39:50 [main] INFO  pages.HomePage - Checking for the presence of the sidebar container using CSS Selector
+2026-06-06 14:39:50 [main] INFO  listeners.TestListener - Test Case Passed: tc001_verifyTravelCategoryDisplayed
+2026-06-06 14:39:50 [main] INFO  listeners.TestListener - Starting Test Case: tc002_verifyTravelCategoryNavigation
+2026-06-06 14:39:50 [main] INFO  tests.TravelCategoryTest - Executing TC002
+2026-06-06 14:39:50 [main] INFO  pages.HomePage - Locating category links using CSS Selector
+2026-06-06 14:39:51 [main] INFO  pages.HomePage - Travel link identified. Clicking to navigate.
+2026-06-06 14:39:53 [main] INFO  pages.TravelPage - Verifying Travel page header display using CSS Selector
+2026-06-06 14:39:54 [main] INFO  listeners.TestListener - Test Case Passed: tc002_verifyTravelCategoryNavigation
+2026-06-06 14:39:54 [main] INFO  listeners.TestListener - Starting Test Case: tc003_verifyTotalBookCount
+2026-06-06 14:39:54 [main] INFO  tests.TravelCategoryTest - Executing TC003
+2026-06-06 14:39:54 [main] INFO  pages.TravelPage - Extracting book details from product cards on page
+2026-06-06 14:39:54 [main] INFO  pages.TravelPage - Found 11 book entities
+2026-06-06 14:39:54 [main] INFO  listeners.TestListener - Test Case Passed: tc003_verifyTotalBookCount
+2026-06-06 14:39:54 [main] INFO  listeners.TestListener - Starting Test Case: tc004_verifyBookNames
+2026-06-06 14:39:54 [main] INFO  tests.TravelCategoryTest - Executing TC004
+2026-06-06 14:39:54 [main] INFO  listeners.TestListener - Test Case Passed: tc004_verifyBookNames
+2026-06-06 14:39:54 [main] INFO  listeners.TestListener - Starting Test Case: tc005_verifyBookPrices
+2026-06-06 14:39:54 [main] INFO  tests.TravelCategoryTest - Executing TC005
+2026-06-06 14:39:54 [main] INFO  listeners.TestListener - Test Case Passed: tc005_verifyBookPrices
+2026-06-06 14:39:54 [main] INFO  listeners.TestListener - Starting Test Case: tc006_verifyNameAndPriceMapping
+2026-06-06 14:39:54 [main] INFO  tests.TravelCategoryTest - Executing TC006
+2026-06-06 14:39:54 [main] INFO  listeners.TestListener - Test Case Passed: tc006_verifyNameAndPriceMapping
+2026-06-06 14:39:54 [main] INFO  listeners.TestListener - Starting Test Case: tc007_verifyNoDuplicateBooks
+2026-06-06 14:39:54 [main] INFO  tests.TravelCategoryTest - Executing TC007
+2026-06-06 14:39:54 [main] INFO  listeners.TestListener - Test Case Passed: tc007_verifyNoDuplicateBooks
+2026-06-06 14:39:54 [main] INFO  listeners.TestListener - Starting Test Case: tc008_verifyPriceFormat
+2026-06-06 14:39:54 [main] INFO  tests.TravelCategoryTest - Executing TC008
+2026-06-06 14:39:54 [main] INFO  pages.TravelPage - Verifying structural components in all book cards
+2026-06-06 14:39:55 [main] INFO  listeners.TestListener - Test Case Passed: tc008_verifyPriceFormat
+2026-06-06 14:39:55 [main] INFO  listeners.TestListener - Starting Test Case: tc009_exportDataToExcel
+2026-06-06 14:39:55 [main] INFO  tests.TravelCategoryTest - Executing TC009
+2026-06-06 14:39:55 [main] INFO  utils.ExcelUtils - Exporting 11 books to Excel: C:\Users\Jigar\Documents\AI project/TravelBooks.xlsx | Sheet: ScrapedBooks
+2026-06-06 14:39:57 [main] INFO  utils.ExcelUtils - Excel data exported successfully to C:\Users\Jigar\Documents\AI project/TravelBooks.xlsx
+2026-06-06 14:39:57 [main] INFO  listeners.TestListener - Test Case Passed: tc009_exportDataToExcel
+2026-06-06 14:39:57 [main] INFO  listeners.TestListener - Starting Test Case: tc010_generateReport
+2026-06-06 14:39:57 [main] INFO  tests.TravelCategoryTest - Executing TC010
+2026-06-06 14:39:57 [main] INFO  listeners.TestListener - Test Case Passed: tc010_generateReport
+2026-06-06 14:39:57 [main] INFO  listeners.TestListener - Starting Test Case: tc011_screenshotOnFailure
+2026-06-06 14:39:57 [main] INFO  tests.TravelCategoryTest - Executing TC011 - Triggering intentional failure for screenshot validation
+2026-06-06 14:39:57 [main] ERROR listeners.TestListener - Test Case Failed: tc011_screenshotOnFailure
+2026-06-06 14:39:57 [main] ERROR listeners.TestListener - Failure Details: 
+java.lang.AssertionError: Intentional assertion failure to trigger and verify the TestListener Screenshot capture feature.
+	at org.testng.Assert.fail(Assert.java:111) ~[testng-7.9.0.jar:7.9.0]
+	at tests.TravelCategoryTest.tc011_screenshotOnFailure(TravelCategoryTest.java:236) ~[test-classes/:?]
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103) ~[?:?]
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580) ~[?:?]
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139) ~[testng-7.9.0.jar:7.9.0]
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:664) ~[testng-7.9.0.jar:7.9.0]
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:228) ~[testng-7.9.0.jar:7.9.0]
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63) ~[testng-7.9.0.jar:7.9.0]
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:961) ~[testng-7.9.0.jar:7.9.0]
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:201) ~[testng-7.9.0.jar:7.9.0]
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148) ~[testng-7.9.0.jar:7.9.0]
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128) ~[testng-7.9.0.jar:7.9.0]
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596) [?:?]
+	at org.testng.TestRunner.privateRun(TestRunner.java:819) [testng-7.9.0.jar:7.9.0]
+	at org.testng.TestRunner.run(TestRunner.java:619) [testng-7.9.0.jar:7.9.0]
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:443) [testng-7.9.0.jar:7.9.0]
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:437) [testng-7.9.0.jar:7.9.0]
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:397) [testng-7.9.0.jar:7.9.0]
+	at org.testng.SuiteRunner.run(SuiteRunner.java:336) [testng-7.9.0.jar:7.9.0]
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52) [testng-7.9.0.jar:7.9.0]
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95) [testng-7.9.0.jar:7.9.0]
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1301) [testng-7.9.0.jar:7.9.0]
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1228) [testng-7.9.0.jar:7.9.0]
+	at org.testng.TestNG.runSuites(TestNG.java:1134) [testng-7.9.0.jar:7.9.0]
+	at org.testng.TestNG.run(TestNG.java:1101) [testng-7.9.0.jar:7.9.0]
+	at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:308) [surefire-testng-3.2.5.jar:3.2.5]
+	at org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:71) [surefire-testng-3.2.5.jar:3.2.5]
+	at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:113) [surefire-testng-3.2.5.jar:3.2.5]
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385) [surefire-booter-3.2.5.jar:3.2.5]
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162) [surefire-booter-3.2.5.jar:3.2.5]
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507) [surefire-booter-3.2.5.jar:3.2.5]
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495) [surefire-booter-3.2.5.jar:3.2.5]
+2026-06-06 14:39:57 [main] INFO  utils.ScreenshotUtils - Screenshot successfully captured and saved at: C:\Users\Jigar\Documents\AI project/Screenshots/tc011_screenshotOnFailure_20260606_143957.png
+2026-06-06 14:39:57 [main] INFO  listeners.TestListener - Starting Test Case: tc012_crossBrowserExecution
+2026-06-06 14:39:57 [main] INFO  tests.TravelCategoryTest - Executing TC012
+2026-06-06 14:39:57 [main] INFO  tests.TravelCategoryTest - Active Browser under test: chrome
+2026-06-06 14:39:57 [main] INFO  listeners.TestListener - Test Case Passed: tc012_crossBrowserExecution
+2026-06-06 14:39:57 [main] INFO  base.BaseTest - Tearing down WebDriver instance
+2026-06-06 14:39:57 [main] INFO  utils.DriverFactory - Quitting WebDriver for thread: main
+2026-06-06 14:39:57 [main] INFO  listeners.TestListener - Test Execution Suite 'Travel Category Validation Test' finished.
+2026-06-06 14:39:58 [main] INFO  listeners.TestListener - Extent report flushed successfully.
